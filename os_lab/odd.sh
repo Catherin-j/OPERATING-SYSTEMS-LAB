@@ -1,0 +1,1 @@
+echo " odd  or even "
